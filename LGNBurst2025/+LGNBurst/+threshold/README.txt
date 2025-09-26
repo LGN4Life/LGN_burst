@@ -1,0 +1,1 @@
+Scripts used to threshold HP data in order to generate sigal and non-sginal spikes (based on clustering in Spike2).
